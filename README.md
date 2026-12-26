@@ -2,14 +2,14 @@
 
 I study Computer Science with a focus on Artificial Intelligence at Asia Pacific University. This collection covers six university projects, including team assignments. My main interests are data quality, interactive systems and the decisions software makes from user input.
 
-| Project | Stack | What to look for |
+| Project | Stack | Project focus |
 | --- | --- | --- |
-| [Employee attrition](employee-attrition/) | R | Comparing classifiers when one outcome is rare |
-| [LinguaHub](linguahub/) | C#, ASP.NET Core MVC, SQLite | Course enrolment, assessments and learner progress |
-| [Mark’s Galactic Kitchen](galactic-kitchen/) | Python, Arcade | Order handling, service feedback and scoring |
-| [Automotive Service Centre](automotive-service/) | Java, Swing | Scheduling, payments and role-specific workflows |
-| [SmartMart](smartmart/) | x86 assembly, NASM | Inventory and checkout with integer arithmetic |
-| [History Calculation](history-calculation/) | Python, Arcade | Predicting movement from recent keyboard input |
+| [Employee attrition](employee-attrition/Group20_employee_attrition_analysis_final.R) | R | Comparing classifiers when one outcome is rare |
+| [LinguaHub](linguahub/Controllers/LearnController.cs) | C#, ASP.NET Core MVC, SQLite | Course enrolment, assessments and learner progress |
+| [Mark’s Galactic Kitchen](galactic-kitchen/game_state.py) | Python, Arcade | Game state and scoring |
+| [Automotive Service Centre](automotive-service/src/asc/service/AppointmentService.java) | Java, Swing | Appointment scheduling |
+| [SmartMart](smartmart/src/SmartMart.asm) | x86 assembly, NASM | Inventory and checkout with integer arithmetic |
+| [History Calculation](history-calculation/history_calculation.py) | Python, Arcade | Predicting movement from recent keyboard input |
 
 ## Employee attrition
 
@@ -28,4 +28,4 @@ In this team game, players prepare and serve orders across three planets. My foc
 
 ## Exploring the projects
 
-Each folder has its own setup notes. The applications are independent local demonstrations. Use synthetic data for testing. The SmartMart source documents the AI-assisted port from the Windows project to Linux i386.
+Each link opens a selected source file from the project. The full applications require additional modules, assets or data that are not included here. The SmartMart source documents the AI-assisted port from the Windows project to Linux i386.
